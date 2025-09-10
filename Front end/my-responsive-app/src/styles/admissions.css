@@ -1,0 +1,51 @@
+/* Overall container style */
+.admission-container {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Heading style */
+  .admission-container h2 {
+    text-align: center;
+    color: white;
+  }
+  
+  /* Table style with properties for column separation */
+  .admission-table {
+    width: 80%; /* You can adjust width as needed */
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    margin-top: 20px;
+  
+    /* Centering the table horizontally */
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .admission-table th, .admission-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+  }
+  
+  .admission-table th {
+    background-color: #f4f4f4;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  /* Ensures each column has its own width for better separation */
+  .admission-table th:nth-child(1), .admission-table td:nth-child(1) {
+    width: 10%;
+  }
+  
+  .admission-table th:nth-child(2), .admission-table td:nth-child(2) {
+    width: 50%;
+  }
+  
+  .admission-table th:nth-child(3), .admission-table td:nth-child(3) {
+    width: 40%;
+  }
+  
+  
+  

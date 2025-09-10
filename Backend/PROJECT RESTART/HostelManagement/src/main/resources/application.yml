@@ -1,0 +1,29 @@
+server:
+  port: 8080  # Change if needed
+
+spring:
+  datasource:
+    url:  jdbc:h2:file:./data/hostel_db_14 # H2 Database stored in a file
+    driver-class-name: org.h2.Driver
+    userName: sa
+    password:  # No password required by default
+  h2:
+    console:
+      enabled: true  # Enables H2 console for debugging
+      path: /h2-console  # Access it at http://localhost:8080/h2-console
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update  # Change to 'create-drop' if you want a fresh database each time
+    show-sql: true  # Logs SQL queries in the console
+    properties:
+      hibernate:
+        format_sql: true  # Pretty print SQL queries
+  application:
+    name: HostelManagement
+
+logging:
+  level:
+    org:
+      springframework:
+        web: DEBUG  # Enables detailed logs for debugging

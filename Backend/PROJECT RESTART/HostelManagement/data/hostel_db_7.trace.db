@@ -1,0 +1,12 @@
+2025-04-01 06:13:09.816252+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SHOW [*]CREATE TABLE rooms"; SQL statement:
+SHOW CREATE TABLE rooms [42000-232]
+2025-04-01 06:13:32.597661+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SHOW  [*]TABLE rooms"; SQL statement:
+SHOW  TABLE rooms [42000-232]
+2025-04-01 06:14:25.412799+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]desc rooms"; expected "DELETE, DROP"; SQL statement:
+desc rooms [42001-232]
+2025-04-01 06:15:40.145683+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SHOW [*]CREATE TABLE ROOMS"; SQL statement:
+SHOW CREATE TABLE ROOMS [42000-232]
